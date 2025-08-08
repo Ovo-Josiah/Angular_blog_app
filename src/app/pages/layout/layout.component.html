@@ -1,0 +1,12 @@
+<div class="sidebar">
+  <app-sidebar (onToggleSideNav)="onToggleSideNav($event)"></app-sidebar>
+</div>
+<!-- <section class="layout-page">
+    <router-outlet></router-outlet>
+  </section> -->
+<app-header
+  [collapsed]="isSideNavCollapsed"
+  [screenWidth]="screenWidth"
+></app-header>
+<app-body [collapsed]="isSideNavCollapsed" [screenWidth]="screenWidth">
+</app-body>

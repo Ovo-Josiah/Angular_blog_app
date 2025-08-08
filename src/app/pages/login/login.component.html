@@ -1,0 +1,46 @@
+<div class="parent">
+  <div class="card w-50 shadow pt-5 pb-5 px-5">
+    <h4 class="card-head fw-bold fs-3 text-center text-primary mb-3">
+      Workroomly Admin Login
+    </h4>
+    <div class="mb-3">
+      <label for="username" class="fw-bold mb-2">Username</label>
+      <input type="text" [(ngModel)]="userObj.username" class="form-control" />
+    </div>
+    <div class="mb-3">
+      <label for="password" class="fw-bold mb-2">Password</label>
+      <input
+        type="password"
+        [(ngModel)]="userObj.password"
+        class="form-control"
+      />
+    </div>
+    <div class="d-grid mt-4">
+      <button type="button" class="btn btn-primary fs-6" (click)="onLogin()">
+        Login
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- <section id="login">
+  <div class="body">
+    <div class="body-head">
+      <h3>Workroomly</h3>
+    </div>
+    <div class="content">
+      <div class="group">
+        <label for="email">Email</label>
+        <input type="email" />
+      </div>
+      <div class="group">
+        <label for="password">Password</label>
+        <input type="password" />
+      </div>
+
+      <div class="mt-4 bt-div">
+        <button class="btn bg-primary" (click)="onSubmit()">Login</button>
+      </div>
+    </div>
+  </div>
+</section> -->

@@ -1,0 +1,46 @@
+<div class="row">
+  <div class="col-md-8 offset-2">
+    <div class="blog-form-card">
+      <div class="form-container">
+        <div class="form-head">
+          <h3 class="form-title">Create Your Blog Post</h3>
+        </div>
+        <div class="form-body">
+          <form [formGroup]="blogForm" (ngSubmit)="onCreateBlog()">
+            <mat-form-field appearance="outline" class="form-content">
+              <mat-label>Blog Title</mat-label>
+              <input matInput formControlName="title" />
+            </mat-form-field>
+
+            <mat-form-field appearance="outline" class="form-content">
+              <mat-label>Publish Status</mat-label>
+              <mat-select formControlName="published">
+                <mat-option value="published">Published</mat-option>
+                <mat-option value="Unpublished">Unpublished</mat-option>
+              </mat-select>
+            </mat-form-field>
+
+            <div class="form-content">
+              <input
+                type="file"
+                (change)="onFileChange($event)"
+                class="file-input"
+                accept="image/*"
+              />
+            </div>
+
+            
+
+            <mat-form-field appearance="outline" class="form-content">
+              <mat-label>Textarea</mat-label>
+              <textarea matInput formControlName="content"></textarea>
+            </mat-form-field>
+            <div class="btn-div">
+              <button type="submit" class="btn-create">Create Blog</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

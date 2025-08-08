@@ -1,0 +1,45 @@
+<div class="blog-create">
+  <h3>Your Blog Section</h3>
+  <p class="fs-4">What is on Your mind?</p>
+</div>
+
+<section class="section">
+  <div class="row g-2">
+    <div class="col-md-12 spotlight-head">
+      <h3 class="display-5 mb-3">Your SpotLight</h3>
+      <button class="create-btn" (click)="createBlogPost()">Create Blog</button>
+    </div>
+    <table class="table table-bordered text-center">
+      <thead class="table-dark">
+        <tr>
+          <th>SN</th>
+
+          <th>Title</th>
+
+          <th>Actions</th>
+        </tr>
+      </thead>
+      @for(blog of blogs; track blog.id){
+      <tbody>
+        <tr>
+          <td>{{ blog.id }}</td>
+
+          <td>{{ blog.title }}</td>
+
+          <td>
+            <button class="btn btn-danger me-3" (click)="onDelte(blog)">
+              Delete
+            </button>
+            <button
+              class="btn btn-warning"
+              routerLink="/blog/edit/{{ blog.id }}"
+            >
+              Edit
+            </button>
+          </td>
+        </tr>
+      </tbody>
+      }
+    </table>
+  </div>
+</section>

@@ -1,0 +1,57 @@
+<div class="sidenav" [ngClass]="collapsed ? 'sidenav-collapsed' : ''">
+  <div class="logo-conatiner">
+    <button class="logo" (click)="toggleCollapse()">{{ logoTitle }}</button>
+    <div class="logo-text" *ngIf="collapsed">{{ title }}</div>
+    <button class="btn-close" *ngIf="collapsed" (click)="closeSidenav()">
+      <i class="fas fa-times close-icon"></i>
+    </button>
+  </div>
+  <div class="scrollwrap scrollwrap_delay">
+    <ul class="sidenav-nav">
+      @for(list of menuList; track $index){
+      <li class="sidenav-nav-item">
+        <a
+          class="sidenav-nav-link"
+          (click)="handleClick(list)"
+          *ngIf="list.item && list.item.length > 0"
+        >
+          <i class="sidenav-link-icon" [class]="list.icon"></i>
+          <span class="sidenav-link-text" *ngIf="collapsed">{{
+            list.label
+          }}</span>
+          <i
+            *ngIf="list.item && collapsed"
+            class="menu-collapse-icon"
+            [ngClass]="
+              !list.expanded ? 'fas fa-angle-right' : 'fas fa-angle-down'
+            "
+          ></i>
+        </a>
+
+        <a
+          *ngIf="!list.item || (list.item && list.item.length === 0)"
+          [routerLink]="list.routerLink"
+          class="sidenav-nav-link"
+          routerLinkActive="active"
+          [routerLinkActiveOptions]="{
+            exact: true
+          }"
+        >
+          <i class="sidenav-link-icon" [class]="list.icon"></i>
+          <span class="sidenav-link-text" *ngIf="collapsed">{{
+            list.label
+          }}</span>
+        </a>
+        <div *ngIf="collapsed && list.item && list.item.length > 0">
+          <app-sublevel-menu
+            [data]="list"
+            [collapsed]="collapsed"
+            [expanded]="list.expanded"
+            [multiple]="multiple"
+          ></app-sublevel-menu>
+        </div>
+      </li>
+      }
+    </ul>
+  </div>
+</div>

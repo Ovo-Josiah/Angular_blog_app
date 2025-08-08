@@ -1,0 +1,94 @@
+// .section{
+//     background: #f4f4f4;
+//     margin-top: 2rem;
+//     padding-top: 1rem;
+//     box-shadow: rgb(131, 131, 131);
+// }
+
+// .spotlight-head{
+//     background: #263238;;
+//     border-top-left-radius: 15px;
+//     border-top-right-radius: 15px;
+//     color: #F4f4f4;
+//     margin-bottom: 1rem;
+//     padding: 1rem 3rem;
+//     display: flex;
+//     justify-content: space-between;
+//     align-items: center;
+// }
+
+// .blog-details{
+    
+//    .blog-detail-background{
+//     position: relative;
+//     border-radius: 5px;
+//     background-color: black;
+//     color: white;
+//     height: 300px;
+
+//     .blog-detail-body{
+//        padding: 2rem;
+
+//       .blog-date{
+//         position: absolute;
+//         top: 8rem;
+//         font-weight: 500;
+//       }
+//       .blog-detail-content{
+//         position: absolute;
+//         top: 11rem;
+        
+//         .detail{
+//             font-weight: 600;
+//             font-size: 15px;
+//         }
+//       }
+
+
+//       .blog-detail-author{
+//         display: flex;
+
+//         position: absolute;
+//         top: 16rem;
+//       }
+//     }
+//    } 
+
+//    .blog-detail-background:before{
+//     content: '';
+//     top: 0;
+//     left: 0;
+//     height: 100%;
+//     width: 100%;
+//     opacity: 0.2;
+//     position: absolute;
+//     background: url('../../../../public/assets/asian\ girl.jpg') no-repeat center center/cover;
+//    }
+// }
+
+
+
+// .create-btn{
+//     display: inline-block;
+//     align-items: center;
+//     outline: none;
+//     border: none;
+//     cursor: pointer;
+//     display: flex;       
+//     padding: 0.65rem 1rem;
+//     justify-content: space-between;
+//     align-content: center;
+//     background: #556ee6;
+//     color: white;
+//     font-weight: 600;
+//     border-radius: 10px;
+//     transition: all .5s ease;
+// }
+
+// .blog-create{
+//     padding: 1rem;
+//     border-radius: 5px;
+//     outline: none;
+//     color: rgb(119, 119, 119);
+//     box-shadow: 0px 0px 10px 0px rgb(34 41 47 / 10%);
+// }

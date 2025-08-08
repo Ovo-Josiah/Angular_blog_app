@@ -1,0 +1,52 @@
+<div class="head" [ngClass]="getHeaderClass()">
+  <div class="head-content">
+    <div class="head-content-left">
+      <h3>{{ user.username | titlecase }}</h3>
+    </div>
+    <div class="head-content-right">
+      <div class="head-menu">
+        <div class="head-menu-item">
+          <button class="head-menu-item-btn ripple">
+            <i class="fas fa-expand menu-icon"></i>
+          </button>
+          <button class="head-menu-item-btn ripple">
+            <i class="fas fa-bell menu-icon"></i>
+          </button>
+        </div>
+      </div>
+      <div
+        class="head-user-avatar-container"
+        [cdkMenuTriggerFor]="headerContent"
+      >
+        <div class="head-user-avatar">
+          <i class="fas fa-user user-avatar"></i>
+          <!-- <h3 class="text-primary user-avatar">
+            {{ userNameFirstLetter | uppercase }}
+          </h3> -->
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+<ng-template #headerContent>
+  <div class="overlay header-body" cdkMenu>
+    <ul>
+      @for(item of userItems; track $index){
+      <li cdkMenuItem>
+        @if(item.title === 'Logout'){
+        <a (click)="handleClick()" class="li-link">
+          <i class="{{ item.icon }} menu-icon"></i>
+          <span>{{ item.title }}</span>
+        </a>
+        } @else {
+        <a [routerLink]="item.routerLink" class="li-link">
+          <i class="{{ item.icon }} menu-icon"></i>
+          <span>{{ item.title }}</span>
+        </a>
+        }
+      </li>
+      }
+    </ul>
+  </div>
+</ng-template>

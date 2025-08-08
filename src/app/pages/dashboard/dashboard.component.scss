@@ -1,0 +1,195 @@
+.col-left{
+    margin-top: 1.5rem;
+    .welcome-card{
+        background: #fff;
+        border-radius: 15px;
+    }
+
+    .welcome-head-container{
+        background: #263238;
+        border-top-left-radius: 15px;
+        border-top-right-radius: 15px;
+        color: #F4f4f4;
+        padding: 1.25rem 1.75rem 3rem;
+        font-size: 16px;
+    }
+
+    .welcome-body-container{
+        display: flex;
+        width: 100%;
+
+        .col-left{
+            width: 30%;
+            display: flex;
+            flex-direction: column;
+            margin-left: 1.5rem;
+            // align-items: center;
+
+            .col-left-content{
+                color: rgb(17, 17, 17);
+                
+                .title{
+                    font-weight: 700;
+                }
+
+                .title-text{
+                    font-size: 16px;
+                    font-weight: 500;
+                }
+            }
+
+            
+
+            .image-container{
+                height: 70px;
+                width: 70px;
+                border-radius: 50%;
+                background: rgb(197, 197, 197);
+                align-items: center;
+                justify-content: center;
+                display: flex;
+                margin-top: -70px;
+                margin-bottom: 1.75rem;
+                border:  4px solid #a3b0f0;
+
+                .user-image{
+                    font-size: 2rem;
+                }
+            }
+        }
+        
+
+        .col-right{
+            width: 70%;
+            padding: 1rem 2rem 1.75rem;
+
+            .per{
+                display: flex;
+                justify-content: space-between;
+                align-content: center;
+                color: rgb(119, 119, 119);
+                font-weight: 500;
+            }
+
+            .user-data{
+                display: inline-block;
+                align-items: center;
+                outline: none;
+                border: none;
+                cursor: pointer;
+                display: flex;       
+                padding: 1rem 1.5rem;
+                justify-content: space-between;
+                align-content: center;
+                background: #556ee6;
+                color: white;
+                font-weight: 600;
+                border-radius: 10px;
+                transition: all .5s ease;
+        
+                .btn-icon{
+                    margin-left: .95rem;
+                }
+            }
+        
+            .user-data:hover{
+                opacity: .8;
+                transform: scale(1.04);
+            }
+        }
+    }
+}
+
+
+.admin-profile{
+    background: #fff;
+    box-shadow: 0px 0px 10px 0px rgb(34 41 47 / 10%);
+    border-radius: 15px;
+    
+
+    .admin-profile-head{
+        background:#263238;
+        color: white;
+        padding: 2rem 2.5rem;
+        border-radius: 15px;
+        border-bottom-left-radius: 0;
+        border-bottom-right-radius: 0;
+        display: flex;
+        align-items: center;
+
+       .admin-profile-image-container{
+            height: 5rem;
+            min-width: 5rem;
+            width: 5rem;
+            border-radius: 50%;
+            background: #556ee6;
+            border: 4px solid #a3b0f0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 2rem;
+
+            .admin-profile-icon{
+                font-size: 3rem;
+            }
+        }
+
+        .admin-profile-name{
+            .admin-name{
+                font-size: 1.5rem;
+                font-weight: 500;
+                margin-bottom: 0.15rem;
+            }
+
+            .admin-post{
+                color: #e9e9e9;
+                font-size: 14px;
+            }
+
+            .admin-stack{
+                .admin-stack-ul{
+                    list-style: none;
+                    display: flex;
+                    flex-wrap: wrap;
+                    margin-left: -2rem;
+
+
+                    .admin-stack-li{
+                        margin-right: 0.725rem;
+                        padding: .5rem .75rem ;
+                        background: #556ee6;
+                        border-radius: 5px;
+                    }
+                }
+
+                .admin-location{
+                    display: flex;
+                    align-items: center;
+
+
+                    .admin-location-icon{
+                        font-size: 1.5rem;
+                        margin-right:  0.725rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .admin-profile-body{
+        padding: 2rem 2.5rem;
+    }
+}
+
+
+
+.A{
+    background: rgb(236, 8, 149) !important;
+}
+.w{
+    background: rgb(80, 3, 95) !important;
+}
+.p{
+    background: rgb(187, 153, 3) !important;
+}
+// rgb(119, 119, 119);

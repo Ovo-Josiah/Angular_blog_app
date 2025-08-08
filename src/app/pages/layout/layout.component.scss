@@ -1,0 +1,42 @@
+// .layout{
+//     position: relative;
+//     display: flex;
+//     background: rgb(236, 244, 248);
+//     height: 100vh;
+//     // overflow-x: hidden;
+// }
+
+// .sidebar{
+//     position: fixed;
+//     top: 0;
+//     width: calc(100vw - 80vw);
+// }
+
+// .layout-page{
+//     position: absolute;
+//     left: calc(100vw - 80vw);
+//     flex: 2;
+// }
+
+
+// // Media Query
+// @media(max-width:500px) {
+//     .layout{
+//         display:flex;
+//         flex-direction: column;
+//     }
+//     .sidebar{
+//         display: none;
+//     }
+//     .layout-page{
+//         position: relative;
+//         width: 100vw;
+//         flex: auto;
+//     }
+// }
+
+// // @media (min-width:501px) and (max-width:768px) {
+// //   .def-bread{
+// //       display: none;
+// //   }
+// // }
